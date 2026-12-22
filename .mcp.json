@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "tuchstn-ai-jobs": { "type": "http", "url": "https://tuchstn.com/jobs-mcp" }
+  }
+}

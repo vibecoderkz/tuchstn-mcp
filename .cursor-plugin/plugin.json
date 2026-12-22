@@ -1,0 +1,19 @@
+{
+  "name": "tuchstn-ai-jobs",
+  "version": "1.0.0",
+  "description": "Search open AI and IT jobs by role, country and remote. Free, read-only, no sign-in.",
+  "author": {
+    "name": "Tuchstn"
+  },
+  "homepage": "https://tuchstn.com/vacancies",
+  "license": "MIT",
+  "keywords": [
+    "jobs",
+    "ai-jobs",
+    "careers",
+    "remote"
+  ],
+  "logo": "assets/icon.png",
+  "mcpServers": ".mcp.json",
+  "repository": "https://github.com/vibecoderkz/tuchstn-mcp"
+}

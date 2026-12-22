@@ -1,0 +1,10 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.tuchstn/ai-jobs",
+  "title": "Tuchstn AI Jobs",
+  "description": "Search open AI and IT jobs by role, country and remote. Free, read-only, no sign-in.",
+  "version": "1.0.0",
+  "websiteUrl": "https://tuchstn.com/vacancies",
+  "icons": [{ "src": "https://tuchstn.com/downloads/tuchstn-icon-512.png", "mimeType": "image/png", "sizes": ["512x512"] }],
+  "remotes": [{ "type": "streamable-http", "url": "https://tuchstn.com/jobs-mcp" }]
+}
